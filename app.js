@@ -1,1 +1,1 @@
-console.log("Hello World updated");
+console.log('Hello World');
